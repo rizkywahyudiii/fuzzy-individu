@@ -2,6 +2,10 @@
 
 Notebook ini membandingkan model fuzzy Mamdani dan Sugeno untuk menentukan prioritas pemulihan delapan insiden kampus.
 
+* Nama : Rizky Wahyudi
+* NIM : 4233250024
+* Kelas : PSIK 23 A
+
 ## Menjalankan
 
 1. Buka `tugas_fuzzy_prioritas.ipynb` di VS Code dan pilih kernel dari `venv`.
